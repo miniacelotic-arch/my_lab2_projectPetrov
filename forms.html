@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 2.3 - Формы</title>
+</head>
+<body>
+
+    <h2>ЗАО Птицефабрика №1</h2>
+    <form action="#" method="post">
+        <table cellpadding="4">
+            <tr>
+                <td align="right">Фамилия</td>
+                <td><input type="text" name="surname" size="30"></td>
+            </tr>
+            <tr>
+                <td align="right">Инициалы</td>
+                <td><input type="text" name="initials" size="30"></td>
+            </tr>
+            <tr>
+                <td align="right">Пароль</td>
+                <td><input type="password" name="password" size="30"></td>
+            </tr>
+            <tr>
+                <td align="right">Адрес получателя</td>
+                <td><input type="text" name="address" size="55"></td>
+            </tr>
+            <tr>
+                <td align="right">Количество</td>
+                <td><input type="text" name="count" size="10"></td>
+            </tr>
+            <tr>
+                <td align="right">Тип</td>
+                <td>
+                    <select name="egg_type">
+                        <option value="chicken" selected>Куриные</option>
+                        <option value="quail">Перепелиные</option>
+                    </select>
+                    <select name="egg_grade">
+                        <option value="selected" selected>Отборные</option>
+                        <option value="first">Первой категории</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td align="right">Доставка</td>
+                <td>
+                    <label><input type="radio" name="delivery" value="post"> Почтой</label>
+                    <label><input type="radio" name="delivery" value="electronic"> Электронно</label>
+                    <label><input type="radio" name="delivery" value="courier"> Курьером</label>
+                </td>
+            </tr>
+            <tr>
+                <td align="right">Требуется накладная</td>
+                <td><input type="checkbox" name="invoice"></td>
+            </tr>
+            <tr>
+                <td align="right" valign="middle">Дополнительная информация</td>
+                <td><textarea name="info" rows="4" cols="65"></textarea></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Заказать">
+                    <input type="reset" value="Отменить">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <hr>
+
+    <h1>Пример формы регистрации сайта</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <div>
+            Логин:<br>
+            <input type="text" name="login" size="25">
+        </div>
+        <div>
+            Пароль:<br>
+            <input type="password" name="reg_pass" value="123456" size="25">
+        </div>
+        <div>
+            URL-адрес сайта:<br>
+            <input type="url" name="site_url" value="http://" size="25">
+        </div>
+        <div>
+            Название сайта:<br>
+            <input type="text" name="site_name" size="25">
+        </div>
+        <div>
+            Описание сайта:<br>
+            <textarea name="site_desc" rows="8" cols="60"></textarea>
+        </div>
+        <div>
+            Тема сайта:<br>
+            <select name="topic">
+                <option value="none" selected>Тема не выбрана</option>
+                <option value="it">Информационные технологии</option>
+                <option value="edu">Образование</option>
+            </select>
+        </div>
+        <div>
+            Баннер 88x31:<br>
+            <input type="file" name="banner">
+        </div>
+        <br>
+        <div>
+            <input type="reset" value="Очистить">
+            <input type="submit" value="Отправить">
+        </div>
+    </form>
+
+</body>
+</html>

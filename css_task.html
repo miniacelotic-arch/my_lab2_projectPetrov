@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Таблицы в HTML - Задание 3</title>
+    <!-- 1. Внешний CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- 2. Внутренний CSS -->
+    <style>
+        .centered-block {
+            text-align: center;
+            margin: 15px 0;
+        }
+        .mono-tag {
+            font-family: "Courier New", monospace;
+            font-size: 18px;
+        }
+        .blue-link {
+            color: blue;
+            text-decoration: underline;
+        }
+        .italic-blue-highlight {
+            background-color: #6699ff;
+            font-style: italic;
+        }
+        .red-bold-italic {
+            color: red;
+            font-weight: bold;
+            font-style: italic;
+        }
+        #math-table {
+            width: 100%;
+            border: 2px double black;
+            border-collapse: collapse;
+        }
+        #math-table th, #math-table td {
+            border: 1px solid black;
+            padding: 4px 8px;
+            width: 20%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Использование ID и внешнего CSS -->
+    <h1 id="main-title">Т а б л и ц ы в HTML</h1>
+
+    <p style="text-indent: 30px;"> <!-- 3. Inline CSS -->
+        <span class="cyan-highlight">Одним из наиболее мощных и широко применяемых в <b>HTML</b> средств</span><br>
+        <span class="cyan-highlight">являются <i><big>таблицы.</big></i></span>
+    </p>
+
+    <p style="text-align: right;">
+        <span class="yellow-highlight">Понятие табличного представления данных не нуждается в</span><br>
+        <span class="yellow-highlight">дополнительном пояснении.</span> В HTML таблицы используются не только<br>
+        традиционно, как метод представления данных, но и как средство<br>
+        <span class="grey-bg">форматирования Web-страниц.</span>
+    </p>
+
+    <div class="purple-heading">Создание простейших HTML-таблиц</div>
+
+    <p>
+        <span class="magenta-badge">Описание</span> <i><u>таблиц</u></i> <u>должно</u> располагаться внутри раздела документа<br>
+        &lt;BODY&gt;.
+    </p>
+
+    <p class="centered-block">
+        Каждая <span class="blue-link">таблица</span> должна <span class="mono-tag">начинаться</span> тэгом &lt;TABLE&gt; и завершаться<br>
+        тэгом &lt;/TABLE&gt;.
+    </p>
+
+    <p class="centered-block">
+        <span class="grey-bg">
+            <span class="italic-blue-highlight">Каждая</span> строка начинается тэгом &lt;TR&gt; (<u>Table Row</u>) и завершается тэгом<br>
+            &lt;/TR&gt;. <span class="red-bold-italic">Отдельная</span> ячейка в строке обрамляется парой тегов &lt;TD&gt; и &lt;/TD&gt;<br>
+            (<u>Table Data</u>) или &lt;TH&gt; и &lt;/TH&gt; (<u>Table Header</u>)
+        </span>
+    </p>
+
+    <div class="table-caption-right">Таблица 1</div>
+    <div class="math-subtitle">Математические выражения</div>
+
+    <table id="math-table">
+        <tr>
+            <th style="text-align: left; font-style: italic;">Поле1</th>
+            <th style="background-color: black; color: white;">Поле 2</th>
+            <th style="background-color: #00ffff; color: blue; text-align: right;">Поле 3</th>
+            <th style="background-color: #ff99cc; color: blue; text-decoration: underline; font-style: italic; text-align: left;">Поле 4</th>
+            <th style="background-color: #ffff00; letter-spacing: 3px;">Поле5</th>
+        </tr>
+        <tr>
+            <td style="color: blue; text-decoration: underline; font-weight: bold;">(a+b)<sup>2</sup></td>
+            <td style="text-align: center; font-weight: bold;">a<sup>2</sup>-b<sup>2</sup></td>
+            <td style="text-align: right; color: blue; font-weight: bold;">(a-b)<sup>3</sup></td>
+            <td style="font-weight: bold;">A<sub>1</sub>+A<sub>2</sub>+...+A<sub>i</sub></td>
+            <td style="text-align: center; color: blue; text-decoration: underline; font-weight: bold;">y=x<sup>2</sup></td>
+        </tr>
+    </table>
+
+</body>
+</html>
